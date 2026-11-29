@@ -3,8 +3,8 @@ em_file.write("Sruthi - Royal Princess Highness" "\tSruthi - Royal Princess High
 
 em_file.close()
 
-# a - used to append on the existing file
+a - used to append on the existing file
 
-# Sample EVEN ODD new file created
+Sample EVEN ODD new file created
 emp_fil = open("EvenOdd.py","w")
 emp_fil.write("n = int(input(\"Enter a Number:\"))\n\nif n%2 == 0:\n\tprint(f\"{n} is Even Number\")\nelse:\n\tprint(f\"{n} is Odd Number\")")
