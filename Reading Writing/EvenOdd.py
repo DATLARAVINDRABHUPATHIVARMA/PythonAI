@@ -1,3 +1,4 @@
+# Program to check whether the given number is Even or Odd
 n = int(input("Enter a Number:"))
 
 if n % 2 == 0:
