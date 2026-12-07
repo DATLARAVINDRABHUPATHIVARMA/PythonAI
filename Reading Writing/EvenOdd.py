@@ -1,6 +1,5 @@
 # Program to check whether the given number is Even or Odd
-n = int(input("Enter a Number:")) # Input from user
-
+n = int(input("Enter a Number:"))
 if n % 2 == 0:
 	print(f"{n} is Even Number") # Even
 else:
