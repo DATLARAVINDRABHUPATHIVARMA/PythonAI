@@ -8,7 +8,7 @@ quotes may be single or double
 """
 
 '''unofficial 
-comments
+comments are written inside the 3 single quotes but it is not a official way to write comments in python
 '''
 
 print('Multi lined comments are shown above')
