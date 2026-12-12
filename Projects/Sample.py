@@ -13,4 +13,3 @@ print(TotalDeepCleaningPrice)
 
 Total = 1412/-
 
-lorem ipsum dolor
