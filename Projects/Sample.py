@@ -12,4 +12,3 @@ TotalDeepCleaningPrice = SaturdayTiffin + SaturdayAuto + SaturdayRapido + Saturd
 print(TotalDeepCleaningPrice)
 
 Total = 1412/-
-
