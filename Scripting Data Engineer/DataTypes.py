@@ -56,16 +56,3 @@ z.from_number
 # <built-in method from_number of type object at 0x00007FF92C24B120>
 type(z)
 # <class 'complex'>
-
-list
-# <class 'list'>
-li=[56,67,89,90,34]
-type(li)
-# <class 'list'>
-t=("rat",56,"op",58)
-t
-('rat', 56, 'op', 58)
-type(t)
-# <class 'tuple'>
-range(10)
-range(0, 10)
