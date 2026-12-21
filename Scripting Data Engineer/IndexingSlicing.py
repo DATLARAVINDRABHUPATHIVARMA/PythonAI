@@ -1,4 +1,4 @@
-# j = "Sruthi Yuvarani"
+j = "Sruthi Yuvarani"
 # j[0::7]
 # 'SYi'
 # j[-4]
