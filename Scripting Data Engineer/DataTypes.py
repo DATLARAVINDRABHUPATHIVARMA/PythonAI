@@ -69,3 +69,75 @@ type(t)
 # <class 'tuple'>
 range(10)
 range(0, 10)
+
+
+# Tuple, List, set, Dictionary are the data types which can hold multiple values.
+t=(56,78,90,36,48)
+t
+(56, 78, 90, 36, 48)
+type(t)
+# <class 'tuple'>
+# a = bytes(['a','b','c'])
+# Traceback (most recent call last):
+#   File "<pyshell#3>", line 1, in <module>
+#     a = bytes(['a','b','c'])
+# TypeError: 'str' object cannot be interpreted as an integer
+a= bytes([65,66,67])
+a
+b'ABC'
+s={1,4,60,67,43,78}
+s
+{1, 67, 4, 43, 60, 78}
+s
+{1, 67, 4, 43, 60, 78}
+s
+{1, 67, 4, 43, 60, 78}
+s.append(6)
+# Traceback (most recent call last):
+#   File "<pyshell#10>", line 1, in <module>
+#     s.append(6)
+# AttributeError: 'set' object has no attribute 'append'
+# s.add(56)
+# s
+# {1, 67, 4, 56, 43, 60, 78}
+s
+{1, 67, 4, 56, 43, 60, 78}
+s.pop()
+1
+
+s
+{67, 4, 56, 43, 60, 78}
+s.pop()
+67
+
+s
+{4, 56, 43, 60, 78}
+x=frozenset(s)
+x
+frozenset({4, 56, 43, 60, 78})
+type(x)
+# <class 'frozenset'>
+dic = {"jemi":5,"shrey":31,"capsey":64}
+dic.values()
+# dict_values([5, 31, 64])
+# dic.keys()
+# dict_keys(['jemi', 'shrey', 'capsey'])
+# dic[1][0][0]
+# Traceback (most recent call last):
+#   File "<pyshell#26>", line 1, in <module>
+#     dic[1][0][0]
+# KeyError: 1
+# dic[0]
+# Traceback (most recent call last):
+#   File "<pyshell#27>", line 1, in <module>
+#     dic[0]
+# KeyError: 0
+# dic["jemi"]
+# 5
+# dic.items()
+# dict_items([('jemi', 5), ('shrey', 31), ('capsey', 64)])
+# dic[120]
+# Traceback (most recent call last):
+#   File "<pyshell#30>", line 1, in <module>
+#     dic[120]
+# KeyError: 120
