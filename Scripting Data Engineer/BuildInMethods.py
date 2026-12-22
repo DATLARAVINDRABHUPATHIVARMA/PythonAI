@@ -126,8 +126,8 @@ print(a.difference(b)) # difference means in a and not in b
 print(b.difference(a)) # difference means in b and not in a
 print(a.symmetric_difference(b)) # symmetric difference which is except intersection
 print(a^b) # symmetric difference symbol
-a={1,2,3}
-b={1,2,3}
+# a={1,2,3}
+# b={1,2,3}
 print(a.isdisjoint(b)) # none of the element must match then it returns true if one matches it gives false
 print(a.issubset(b)) # subset a in b
 print(a.issuperset(b)) # superset b in a
