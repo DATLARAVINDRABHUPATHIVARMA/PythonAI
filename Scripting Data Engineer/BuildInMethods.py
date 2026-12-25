@@ -75,7 +75,6 @@ print(a.copy()) # copy the list
 a.reverse() # reverse the list
 a
 
-
 # Tuples
 a=(90,34,67,28)
 print(a.count(34)) # counts the no of times the element occurs
