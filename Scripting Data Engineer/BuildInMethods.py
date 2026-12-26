@@ -82,7 +82,7 @@ print(a.count(34)) # counts the no of times the element occurs
 print(a.index(28)) # return index of the element
 a.index(90,0,2) # start and end
 
-Dictionaries Mapping
+# Dictionaries Mapping
 per = {"nm":"Jemi", 'age':26, 'role':"batter", 'num':5}
 print(per.get("nm")) # enter key return value
 print(per.get("position","unknown")) # default case
